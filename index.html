@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Hari ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="floatingElements"></div>
+    <canvas id="fireworksCanvas"></canvas>
+
+    <button class="music-button" id="musicButton" onclick="toggleMusic()">
+        ♫ Play Music
+    </button>
+
+    <main class="container">
+
+        <section class="welcome" id="welcome">
+            <div class="small-text">A little surprise made with love ♡</div>
+            <h1>Happy Birthday<br>Hari! 🎂</h1>
+            <p>Today is all about you. So, I made something special...</p>
+            <button class="main-button" onclick="openSurprise()">
+                Open Your Surprise ♡
+            </button>
+            <div class="decoration">🌷 🦋 🌸</div>
+        </section>
+
+        <div id="surpriseContent" class="hidden">
+
+            <!-- LETTER -->
+
+            <section class="card">
+                <h2>A Little Letter For You 🤍</h2>
+
+                <p>Some people enter our lives and become a beautiful part of our story. You were one of those people.</p>
+
+                <p>We first met in Class 2, and slowly, without even realising it, we became best friends.</p>
+
+                <p>We shared so many memories, laughter and little moments that made our school life special.</p>
+
+                <p>We were so close, and those years will always have a special place in my heart.</p>
+
+                <p>But from Class 11, somehow everything started changing. Life took different turns, and we slowly drifted apart.</p>
+
+                <p>Maybe things are not the same anymore, and that's okay. I don't want to forget the good memories just because things changed.</p>
+
+                <p>I genuinely hope this new year of your life brings you happiness, success, peace and everything your heart wishes for.</p>
+
+                <p class="signature">With love,<br>Anushka 🤍</p>
+            </section>
+
+
+            <!-- MEMORY GARDEN -->
+
+            <section class="card garden">
+                <h2>Our Little Memory Garden 🌷</h2>
+                <div class="flowers">🌷 🌸 🌼 🌻 🌺</div>
+                <p>Some memories never fade, even when people grow apart. 🤍</p>
+            </section>
+
+
+            <!-- HIDDEN MESSAGE -->
+
+            <section class="card">
+                <h2>If I Could Turn Back Time... ♡</h2>
+
+                <p>There are some moments I wish I could visit one more time, just to experience those little moments again.</p>
+
+                <button class="main-button" onclick="showHiddenMessage()">
+                    Open This Little Message ♡
+                </button>
+
+                <p id="hiddenMessage" class="hidden hidden-message">
+                    If I could turn back time, I would revisit those simple school days, those silly laughs and all the memories that once meant so much. Not to change anything, but just to feel those moments once again. 🤍
+                </p>
+            </section>
+
+
+            <!-- BIRTHDAY CAKE -->
+
+            <section class="card">
+                <h2>A Birthday Cake For You 🎂</h2>
+                <p>Tap each candle to blow it out!</p>
+
+                <div class="cake-area">
+                    <div class="candles">
+                        <span class="candle" onclick="blowCandle(this)">🕯️</span>
+                        <span class="candle" onclick="blowCandle(this)">🕯️</span>
+                        <span class="candle" onclick="blowCandle(this)">🕯️</span>
+                    </div>
+                    <div class="cake">🎂</div>
+                </div>
+
+                <p id="cakeMessage" class="hidden">
+                    May all your wishes come true! ✨
+                </p>
+            </section>
+
+
+            <!-- MAKE A WISH -->
+
+            <section class="card">
+                <h2>Make A Wish ✨</h2>
+
+                <p>Close your eyes, think of something special and make a wish.</p>
+
+                <button class="main-button" onclick="makeWish()">
+                    Make a Wish ♡
+                </button>
+
+                <div id="wishMessage" class="hidden">
+                    <h2>Happy Birthday Hari! ♡</h2>
+
+                    <p>May this year be filled with beautiful surprises, genuine smiles, new beginnings and countless reasons to be happy.</p>
+
+                    <p class="signature">Lots of love,<br>Anushka 🤍</p>
+                </div>
+            </section>
+
+
+            <!-- FINAL ENVELOPE -->
+
+            <section class="card">
+                <h2>One Last Little Surprise 💌</h2>
+
+                <p>Before you leave, there's one last message waiting for you.</p>
+
+                <div class="envelope" id="envelope" onclick="openEnvelope()">
+                    <div class="envelope-back"></div>
+                    <div class="envelope-letter">♡</div>
+                    <div class="envelope-front"></div>
+                    <div class="envelope-flap"></div>
+                </div>
+
+                <button class="main-button" onclick="openEnvelope()">
+                    Open Your Last Surprise ♡
+                </button>
+
+                <div id="finalLetter" class="hidden final-letter">
+                    <h2>For You, Hari 🤍</h2>
+
+                    <p>I don't know where life will take us from here, but I will always be grateful that our paths crossed.</p>
+
+                    <p>We may not share the same bond we once had, but the memories we created will always remain a beautiful part of my life.</p>
+
+                    <p>I don't expect anything to go back to how it was. I just hope life treats you kindly and gives you every happiness you deserve.</p>
+
+                    <h2 class="final-heading">Happy Birthday Hari! ♡</h2>
+
+                    <p class="signature">With love,<br>Anushka 🤍</p>
+                </div>
+            </section>
+
+            <footer>Made with love, just for you ♡</footer>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
